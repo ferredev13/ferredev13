@@ -1,85 +1,62 @@
 # 👋 Olá, eu sou o Márcio Ferre
 
-**Full-Stack Developer** em transição de carreira, atualmente atuando como **Analista de TI Jr (Johnson & Johnson, via AS2 Group)**.
+**Especialista em Suporte, Evolução de Sistemas e Data Analytics**
 
-Trabalho no ciclo completo de desenvolvimento: análise de requisitos, modelagem de dados, desenvolvimento, testes, documentação e sustentação de sistemas internos.
-
----
-
-## 🚀 Tech Stack
-
-**Frontend**
-- React (Hooks, Context API, React Router)
-- HTML5, CSS3, JavaScript (ES6+)
-
-**Backend**
-- Node.js, Express
-- APIs REST, JWT, Validação
-
-**Banco de Dados**
-- SQL Server, MySQL, SQLite
-
-**Ferramentas**
-- Git & GitHub
-- VS Code, DBeaver, Postman
-- Power BI (DAX + Power Query)
+Atuo no ciclo de vida completo de desenvolvimento e sustentação de sistemas críticos: desde a análise de impacto, modelagem de banco de dados e testes, até a elaboração de documentação técnica regulatória e resolução de incidentes complexos em produção. Minha paixão é garantir a estabilidade operacional e utilizar dados (e IA) para destravar gargalos de negócio.
 
 ---
 
-## 💼 Projetos em Destaque
+## 🚀 Tech Stack & Skills
 
-### 1. 🏋️ Workout Routine Generator (Full-Stack)
-Aplicação full-stack que gera **rotinas de treino personalizadas** a partir do perfil do usuário.
+**Sustentação, Dados & IA (Core Skills)**
+- Banco de Dados: SQL Server, MySQL, SQLite
+- Data Analytics: Power BI, Python (Análise exploratória)
+- Automação & IA: Integração com LLMs (Gemini, Claude), Estruturação Markdown
+- Análise de Sistemas: Troubleshooting em sistemas, Documentação de Projetos
 
-- Frontend: React (formulários, exibição dinâmica das rotinas)
-- Backend: Node.js + Express (API REST com regras de negócio)
-- Banco: MySQL
+**Desenvolvimento Web (Backend & Familiaridade)**
+- Backend: Node.js, Express, APIs REST, JWT
+- Front-End (Noções): React, HTML5, CSS3, JavaScript - Foco em compreensão de arquitetura web para integração e consumo de APIs.
 
+**Ferramentas & Governança**
+- Git, GitHub, VS Code, Postman, Jira
+
+---
+
+## 💼 Projetos & Estudos de Caso
+
+### 1. 🏭 Simulação de Regras de Negócio Industriais (Case Técnico)
+Reprodução (com dados 100% fictícios e anonimizados) de lógicas complexas aplicadas a linhas de produção para garantia de qualidade e rastreabilidade:
+- Implementação de regras de negócio para sistemas de missão crítica.
+- Cálculos de peso, tara e validações de *bypass* de etapas.
+- Estruturação de consultas SQL otimizadas para validação em produção.
+- Documentação técnica e governança.
+> Repositório: `[link para o repositório público de simulação]`
+
+### 2. 🧠 Base de Conhecimento Otimizada para IA (Estruturação)
+Modelos de estruturação de documentação técnica utilizando Markdown, organizados para facilitar o consumo por Inteligências Artificiais (como Gemini e Claude). O objetivo é acelerar diagnósticos técnicos e sumarização de logs de suporte.
+> Repositório: `[link para o repositório com seus templates de Markdown]`
+
+### 3. 🏋️ Workout Routine Generator (Full-Stack)
+Aplicação full-stack que gera rotinas de treino personalizadas a partir do perfil do usuário.
+- Frontend: React / Backend: Node.js + Express / Banco: MySQL
 > Repositório: `[link do repositório aqui]`
 
----
-
-### 2. 📚 API de Gestão de Livros (Node.js + SQL) – *em desenvolvimento*
-API REST para gestão de livros, autores e categorias.
-
-- Node.js + Express
-- Banco relacional (SQLite/Postgres/MySQL)
-- Organização em camadas (controllers, services, models)
-- Testes unitários com Jest (planejados/implementados)
-
+### 4. 📚 API de Gestão de Livros (Node.js + SQL) – *em desenvolvimento*
+API REST estruturada em camadas (controllers, services, models) focada em boas práticas e testes unitários.
 > Repositório: `[link do repositório aqui]`
-
----
-
-### 3. 🧪 Sistema de Agulhas – Simulação Técnica
-Reprodução (com dados fictícios) do projeto interno que desenvolvi como Analista de TI Jr:
-- Regras de negócio complexas
-- Cálculos de peso, tara, validações
-- Consultas SQL otimizadas
-- Documentação técnica
-
-> Repositório: `[link para o repositório público de simulação, se você criar]`
-
----
-
-## 📊 Outros Projetos & Estudos
-
-- ToDo List Web
-- Automação de relatórios e dashboards com Power BI
-- Scripts para manipulação de dados e apoio a times de operação
 
 ---
 
 ## 📫 Como falar comigo
 
 - LinkedIn: [linkedin.com/in/marcioferre](https://linkedin.com/in/marcioferre)
-- GitHub: [github.com/ferredev13](https://github.com/ferredev13)
 - E-mail: `ferredev13@gmail.com`
 
-> Sempre aberto a aprender, colaborar e evoluir como desenvolvedor Full-Stack. 🚀
+> Movido pelo aprendizado contínuo, focado em governança, performance e na aplicação de IA para a melhoria de processos técnicos. 🚀
 
 ### 🔧 Tecnologias & Ferramentas  
-![SQL](https://img.shields.io/badge/SQL-MySQL%20%7C%20PostgreSQL-blue)  
+![SQL](https://img.shields.io/badge/SQL-MySQL%20%7C%20SQL%20Server-blue)  
 ![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-yellow)  
 ![Python](https://img.shields.io/badge/Python-Data%20Science%20%7C%20Machine%20Learning-green)  
 
