@@ -61,7 +61,7 @@ API REST estruturada em camadas (controllers, services, models) focada em boas p
 ## 📫 Como falar comigo
 
 - **Portfólio & Cases:** [ferredev13.github.io](https://ferredev13.github.io)
-- **LinkedIn:** [linkedin.com/in/marcioferre](https://linkedin.com/in/marcioferre)
+- **LinkedIn:** [linkedin.com/in/marcioferre](https://linkedin.com/in/marcioferrepereira)
 - **E-mail:** `ferredev13@gmail.com`
 
 > Movido pelo aprendizado contínuo, focado em governança, performance e na aplicação de IA para a melhoria de processos técnicos. 🚀
