@@ -23,7 +23,17 @@ Atuo no ciclo de vida completo de desenvolvimento e sustentação de sistemas cr
 
 ---
 
-## 💼 Projetos & Estudos de Caso
+## 🏢 Impacto em Produção (Experiência Corporativa)
+*Projetos desenvolvidos em ambiente corporativo de missão crítica (Código fechado sob NDA). Atuação direta em análise de impacto, desenvolvimento estrutural e documentação.*
+
+*   **Otimização de Fluxo Produtivo e Novas Regras de Negócio:** Desenvolvimento Full-Stack e modelagem de banco de dados para suportar novas linhas de produtos no sistema legado, implementando lógicas de *bypass* para destravar gargalos operacionais e revitalizando fontes de dados para interfaces de rastreabilidade.
+*   **Modernização de Regras de Negócio e Parsing de Dados:** Evolução sistêmica com alterações em banco de dados e backend. Destaque para rotinas de *parsing* avançado (tratamento de strings de leitoras 2D) visando adequação a padrões internacionais de numeração (GTIN).
+*   **Refatoração e Eficiência em Documentação de Processos:** Refatoração de fontes de dados para geração de documentação em etapas críticas, otimizando a consulta a tabelas de rastreabilidade e eliminando falsos bloqueios sistêmicos.
+*   **Padronização e Compliance de Dados:** Ajuste sistêmico com lógicas de validação avançadas em sistemas de impressão de etiquetas operacionais, assegurando total compliance com as exigências de controle de linha.
+
+---
+
+## 💼 Projetos & Estudos de Caso (Repositórios Públicos)
 
 ### 1. 🏭 Simulação de Regras de Negócio Industriais (Case Técnico)
 Reprodução (com dados 100% fictícios e anonimizados) de lógicas complexas aplicadas a linhas de produção para garantia de qualidade e rastreabilidade:
